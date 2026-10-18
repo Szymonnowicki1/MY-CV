@@ -1,18 +1,18 @@
 import { useState } from "react";
 
 const skills = [
-    {name:"HTML", level:95, category: "frontend"},
-    {name:"CSS", level:60, category: "frontend"},
-    {name:"JavaScript", level:60, category: "frontend"},
-    {name:"React", level:35, category: "frontend"},
-    {name:"Tailwind CSS", level:40, category: "frontend"},
-    {name:"Next.js", level:30, category: "frontend"},
+    {name:"HTML", level:10, category: "frontend"},
+    {name:"CSS", level:90, category: "frontend"},
+    {name:"JavaScript", level:85, category: "frontend"},
+    {name:"React", level:70, category: "frontend"},
+    {name:"Tailwind CSS", level:80, category: "frontend"},
+    {name:"Next.js", level:50, category: "frontend"},
 
     {name:"Node.js", level:20, category: "backend"},
-    {name:"MongoDB", level:20, category: "backend"},
+    {name:"MongoDB", level:30, category: "backend"},
 
-    {name:"Git", level:70, category: "tools"},
-    {name:"GitHub", level:80, category: "tools"},
+    {name:"Git", level:90, category: "tools"},
+    {name:"GitHub", level:90, category: "tools"},
     {name:"VSC", level:90, category: "tools"},
     {name:"Figma", level:70, category: "tools"},
 
