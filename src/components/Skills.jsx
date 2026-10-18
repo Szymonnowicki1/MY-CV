@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 const skills = [
-    {name:"HTML", level:10, category: "frontend"},
+    {name:"HTML", level:100, category: "frontend"},
     {name:"CSS", level:90, category: "frontend"},
     {name:"JavaScript", level:85, category: "frontend"},
     {name:"React", level:70, category: "frontend"},
